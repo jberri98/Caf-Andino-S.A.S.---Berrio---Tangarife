@@ -44,7 +44,7 @@ cd ciso-assistant-community
 # Navegar a https://localhost:8443/
 ```
 
-* **La demostración en vivo de la instancia de CISO Assistant, el recorrido por las seis fases modeladas y la sustentación ejecutiva se encuentran disponibles en el siguiente enlace: Video de sustentación (10–12min): [Enlace al video en YouTube(https://youtu.be/gu_R_3jSx4Q)]**
+* **La demostración en vivo de la instancia de CISO Assistant, el recorrido por las seis fases modeladas y la sustentación ejecutiva se encuentran disponibles en el siguiente enlace: Video de sustentación (10–12min): [Enlace al video en YouTube](https://youtu.be/gu_R_3jSx4Q)**
 
 ## 👤 Autoría y Contribución
 
