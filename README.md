@@ -16,7 +16,7 @@ Este repositorio documenta el diseño, despliegue, modelación operativa y evalu
 
 Desde una **perspectiva gerencial**, el proyecto demuestra cómo una pyme agroindustrial y de comercio electrónico puede estructurar su gobierno de ciberseguridad, proteger sus activos críticos, gestionar riesgos operativos y climáticos, y rendir cuentas ante la Junta Directiva mediante indicadores claros y decisiones basadas en el apetito de riesgo.
 
-Desde una **perspectiva técnica**, el trabajo abarca el despliegue autoalojado (*self-hosted*) sobre contenedores Docker en **Kali Linux** virtualizado, la parametrización relacional del ecosistema organizacional, la valoración cuantitativa/cualitativa de riesgos, el mapeo de controles del Anexo A de **ISO/IEC 27001:2022**, la evaluación de la función **GOBERNAR (GV)** del **NIST CSF 2.0** y la generación de la Declaración de Aplicabilidad (SoA).
+Desde una **perspectiva técnica**, el trabajo abarca el despliegue autoalojado sobre contenedores Docker en **Kali Linux** virtualizado, la parametrización relacional del ecosistema organizacional, la valoración cuantitativa/cualitativa de riesgos, el mapeo de controles del Anexo A de **ISO/IEC 27001:2022**, la evaluación de la función **GOBERNAR (GV)** del **NIST CSF 2.0** y la generación de la Declaración de Aplicabilidad (SoA).
 
 ---
 
@@ -24,11 +24,11 @@ Desde una **perspectiva técnica**, el trabajo abarca el despliegue autoalojado 
 
 La instancia GRC fue desplegada en un entorno controlado con las siguientes especificaciones base:
 
-* **Hipervisor:** Oracle VirtualBox (Red en modo *Bridged* / *NAT* con redirección de puertos).
-* **Sistema Operativo Anfitrión (VM):** Kali Linux (4 vCPU, 8–16 GB RAM, 30 GB de almacenamiento dinámico).
+* **Hipervisor:** Oracle VirtualBox (Red en modo *NAT* con redirección de puertos).
+* **Sistema Operativo Anfitrión (VM):** Kali Linux (4 vCPU, 8GB RAM, 40GB de almacenamiento dinámico).
 * **Motor de Contenedores:** Docker Engine + Docker Compose v2.
 * **Plataforma GRC:** CISO Assistant Community Edition (orquestando servicios de *Frontend*, *Backend* y proxy inverso *Caddy* sobre `https://localhost:8443/`).
-* **Dominio Principal Modelado:** `Café Andino S.A.S. - [Apellido1] - [Apellido2]`
+* **Dominio Principal Modelado:** `Café Andino S.A.S. - Berrio - Tangarife`
 
 ### Despliegue Rápido (Reproducibilidad)
 
@@ -42,3 +42,11 @@ cd ciso-assistant-community
 
 # 3. Acceso a la interfaz web
 # Navegar a https://localhost:8443/
+```
+
+* **La demostración en vivo de la instancia de CISO Assistant, el recorrido por las seis fases modeladas y la sustentación ejecutiva se encuentran disponibles en el siguiente enlace: Video de sustentación (10–12min): [Enlace al video en YouTube]**
+
+## 👤 Autoría y Contribución
+
+Este proyecto fue desarrollado de manera individual, asumiendo tanto el liderazgo técnico de implementación como la revisión de calidad, coherencia normativa y auditoría interna en todas las fases: 
+**Integrante Correo Institucional, rol y Alcance de Contribución:** [Junior Armando Berrio Tangarife] - Liderazgo y Revisión Integral (Fases 1 a 6): Despliegue de infraestructura en Kali Linux/Docker, modelación parcial de Café Andino S.A.S., evaluación de riesgos, auditoría ISO 27001 / NIST CSF 2.0, redacción del informe IEEE y sustentación en video.
